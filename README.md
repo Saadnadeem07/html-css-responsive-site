@@ -9,7 +9,7 @@ I created this project after completing the [HTML & CSS course by Jonas Schmedtm
 
 ## 🌐 Live Preview
 
-🔗 [View the live site on GitHub Pages](https://your-username.github.io/html-css-responsive-site/)
+🔗 [View the live site on GitHub Pages](https://saadnadeem07.github.io/html-css-responsive-site/)
 
 ---
 
@@ -36,29 +36,20 @@ I created this project after completing the [HTML & CSS course by Jonas Schmedtm
 
 ---
 
-## 📷 Screenshots
+## 📚 Learning Sources
 
-> _You can add screenshots here showing how the site looks on desktop, tablet, and mobile._
+This project was built by combining the knowledge gained from:
+
+- ✅ Jonas Schmedtmann’s HTML & CSS course on Udemy
 
 ---
 
-📚 Learning Sources
-This project was built by combining the knowledge gained from:
-✅ Jonas Schmedtmann’s HTML & CSS course on Udemy
+# 🧠 Purpose of This Project
 
-No GPT or similar thing is used instead I used the following if stucjed at any place.
-✅ MDN Web Docs
-✅ W3Schools
+### I’ve started a focused journey to master full-stack web development — beginning with HTML and CSS, then progressing through JavaScript, the MERN stack, and eventually Next.js — all **without using any AI tools**. This project is one of the first in that journey. Instead of AI, I rely on trusted resources like MDN, W3Schools, and official documentation to truly understand and build each concept myself.
 
-🧠 Purpose of This Project
-I started practicing frontend development by building projects without relying on AI tools.
-This project is one of the first in that journey — focused on improving:
+---
 
-HTML/CSS structuring and syntax
-Responsive design techniques
-Visual hierarchy and layout skills
-Real-world development flow using VS Code + Git + GitHub
-
-📄 License
-This project is open-source and free to use for learning and personal practice.
-Do not use commercially without permission.
+# 📄 License
+## This project is open-source and free to use for learning and personal practice.
+### Do not use commercially without permission.
